@@ -1,0 +1,68 @@
+{
+	"$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/master/NewHorizons/schema.json",
+	"name" : "Final Destination (NOT THE BLOODY SMASH BROS STAGE OR MOVIE SERIES)",
+	"starSystem" : "mbvm.iltvotdsmbifp3_dotm",
+	"Spawn" : 
+	{
+		"playerSpawn": {
+			"position": {"x": 0, "y": 1550, "z": 0},
+			"startWithSuit": true
+		},
+		"shipSpawn": {
+			"position": {"x": 0, "y": 1540, "z": 0}
+		}
+	},
+	"Base" :
+	{
+		"surfaceGravity" : 12,
+		"surfaceSize" : 1000,
+		"hasMapMarker" : true,
+		"hasAmbientLight" : true
+	},
+	"Orbit" :
+	{
+        "semiMajorAxis" : 12000,
+		"inclination" : 2,
+		"primaryBody" : "Sol",
+		"isMoon" : false,
+		"longitudeOfAscendingNode" : 0,
+		"eccentricity" : 0.017,
+		"argumentOfPeriapsis": 102,
+		"trueAnomaly" : 358,
+		"axialTilt" : 23,
+		"siderealPeriod" : 6
+	},
+	"Water" : {
+		"size" : 1106,
+		"tint" : 
+		{
+			"r" : 28,
+			"g" : 56,
+			"b" : 80,
+			"a" : 255
+		}
+	},
+	"Atmosphere" :
+	{
+		"hasOxygen" : true,
+		"hasAtmosphere" : true,
+		"size" : 1750,
+		"fogTint" : 
+		{
+			"R" : 90,
+			"G" : 128,
+			"B" : 128,
+			"A" : 255
+		},
+		"fogDensity": 0.1,
+		"fogSize": 1750
+	},
+	"HeightMap" :
+	{
+		"heightMap" : "planets/assets/mbvm/final_destination_heightmap.png",	
+		"textureMap" : "planets/assets/mbvm/final_destination_colormap.png",	
+		"minHeight" : 1000,
+		"maxHeight" : 1185,
+		"resolution" : 768
+	}
+}

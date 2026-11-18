@@ -1,0 +1,69 @@
+{
+	"$schema": "https://raw.githubusercontent.com/xen-42/outer-wilds-new-horizons/master/NewHorizons/schema.json",
+	"name" : "Sol",
+	"starSystem" : "mbvm.iltvotdsmbifp3_dotm",
+	"Base" :
+	{
+		"surfaceGravity" : 100,
+		"surfaceSize" : 1000,
+		"hasMapMarker" : true,
+		"gravityFallOff" : "inverseSquared",
+		"centerOfSolarSystem" : true
+	},
+	"Orbit" :
+	{
+		"isStatic" : true
+	},
+	"Atmosphere" :
+	{
+		"size" : 2200,
+		"fogTint" : 
+		{
+			"r" : 245,
+			"g" : 197,
+			"b" : 126,
+			"a" : 255
+		},
+		"fogDensity": 0.4,
+		"fogSize": 2200
+	},
+	"Star" :
+	{
+		"size" : 2000,
+		"starRampTexture": "planets/assets/sol_ramp.png",
+		"starCollapseRampTexture": "planets/assets/sol_collapse_ramp.png",
+		"tint" : 
+		{
+			"r" : 255,
+			"g" : 158,
+			"b" : 45,
+			"a" : 255
+		},
+		"solarLuminosity" : 1,
+		"lightRadius": 75000,
+		"lightTint": 
+		{
+			"r" : 255,
+			"g" : 250,
+			"b" : 240,
+			"a" : 255
+		},
+		"stellarDeathType" : "planetaryNebula",
+		"stellarRemnantType": "whiteDwarf",
+		"lifespan": 21.999,
+		"supernovaSize" : 3950,
+		"curve": [
+			{ "time": 0, "value": 1 },
+			{ "time": 12, "value": 1 },
+			{ "time": 21, "value": 2.3 }
+		],
+		"endTint": 
+		{
+			"r" : 255,
+			"g" : 7,
+			"b" : 7,
+			"a" : 255
+		}
+
+	}
+}
