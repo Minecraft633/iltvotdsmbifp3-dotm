@@ -1,0 +1,43 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Big Star",
+	"starSystem" : "mbvm.iltvotdsmbifp3_dotm",
+	"Base" :
+	{
+		"surfaceGravity" : 50,
+		"surfaceSize" : 1000,
+		"hasMapMarker" : true,
+		"gravityFallOff" : "inverseSquared"
+	},
+	"Orbit" :
+	{	
+		"primaryBody" : "Sol",
+		"semiMajorAxis" : 250000,
+		"argumentOfPeriapsis" : 89,
+		"inclination": 89,
+		"showOrbitLine" : true,
+		"siderealPeriod" : 100,
+		"isStatic" : false
+	},
+	"Star" :
+	{
+		"size" : 10000,
+		"lifespan": 12,
+		"supernovaSize" : 18000,
+		"stellarDeathType" : "supernova",
+		"stellarRemnantType": "blackHole",
+		"starRampTexture": "planets/assets/big_star_ramp.png",
+		"tint": {
+			"r": 182,
+			"g": 32,
+			"b": 0,
+			"a": 255
+		},
+		"endTint": {
+			"r": 136,
+			"g": 0,
+			"b": 0,
+			"a": 255
+		}
+	}
+}
