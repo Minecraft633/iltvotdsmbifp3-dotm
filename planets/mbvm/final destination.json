@@ -64,5 +64,39 @@
 		"minHeight" : 1000,
 		"maxHeight" : 1185,
 		"resolution" : 768
+	},
+	"Props": {
+		"details": [
+			{	
+				"assetBundle" : "planets/assets/mbvm/mbvm_asset_bundle",
+				"position": {"x": 198.8651, "y": 1068.462, "z": 262.2505},
+				"alignRadial": true,
+                "path": "Assets/MBVMAssetBundle/Shed.prefab",
+				"rename": "Shed",
+                "keepLoaded": true
+			}
+		]
+	},
+	"Volumes": {
+		"audioVolumes": [
+			{
+				"audio": "planets/assets/radio.mp3",
+				"radius": 1,
+				"track": "music",
+				"volume": 0.5,
+				"parentPath": "Sector/Shed",
+				"isRelativeToParent": true,
+				"position": {"x": -1.677, "y": 0.251, "z": 1.32}
+			}
+		]
+	},
+	"Signal" : 
+	{
+		"Signals" : 
+		[
+			{ "Frequency" : "Traveler", "name" : "On sight, Kanye West", "AudioClip" : "planets/assets/radio.mp3", "SourceRadius" : 1, "detectionRadius": 200, "identificationRadius" : 100, "position": {"x": -1.677, "y": 0.251, "z": 1.32}, "parentPath": "Sector/Shed", "isRelativeToParent": true }
+		]
 	}
 }
+
+
