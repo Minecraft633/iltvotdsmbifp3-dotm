@@ -12,7 +12,7 @@
 	"Orbit" :
 	{
 		"semiMajorAxis" : 5200,
-		"primaryBody" : "Final Destination (NOT THE BLOODY SMASH BROS STAGE OR MOVIE SERIES)",
+		"primaryBody" : "Final Destination (NOT THE BLOODY SMASH BROS STAGE OR MOVIE SERIES OR FNF SONG)",
 		"isMoon" : true,
 		"inclination" : 10,
 		"isTidallyLocked" : false
