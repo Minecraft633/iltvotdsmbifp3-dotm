@@ -40,20 +40,10 @@
 	},
 	"Star" :
 	{
-		"curve": [
-			{
-				"time": 1,
-				"value": 1
-			},
-			{
-				"time": 11,
-				"value": 0.8
-			}
-		],
 		"size" : 8000,
 		"lifespan": 12,
 		"supernovaSize" : 18000,
-		"solarLuminosity": 2,
+		"solarLuminosity": 1,
 		"stellarDeathType" : "supernova",
 		"stellarRemnantType": "blackHole",
 		"starRampTexture": "planets/assets/big_star_ramp.png",
