@@ -23,7 +23,7 @@
 	{
         "semiMajorAxis" : 12000,
 		"inclination" : 2,
-		"primaryBody" : "Sol",
+		"primaryBody" : "Sublimination",
 		"isMoon" : false,
 		"longitudeOfAscendingNode" : 0,
 		"eccentricity" : 0.017,
