@@ -22,6 +22,25 @@
 		"heightMap" : "planets/assets/mbvm/MimasHeight.png",	
 		"textureMap" : "planets/assets/mbvm/MimasSurface.png",	
 		"minHeight" : 85,
-		"maxHeight" : 105
+		"maxHeight" : 105,
+		"tileBlendMap": "planets/assets/mbvm/mimas_blendmap.png",
+        "baseTile": {
+            "size": 4,
+			"textureTile": "planets/assets/tile/Terrain_TS_MoonRocks_cueball.png",
+            "normalTile": "planets/assets/tile/Terrain_TS_MoonRocks_n.png",
+            "normalStrength": 1
+        },
+        "redTile": {
+            "size": 4,
+            "textureTile": "planets/assets/tile/Terrain_TH_CraterRock_cueball.png",
+            "normalTile": "planets/assets/tile/Terrain_TH_CraterRock_n.png",
+            "normalStrength": 2
+        },
+		"greenTile": {
+            "size": 4,
+			"textureTile": "planets/assets/tile/Terrain_THM_Moon_cueball_d.png",
+            "normalTile": "planets/assets/tile/Terrain_THM_Moon_n.png",
+            "normalStrength": 1
+        }
 	}
 }

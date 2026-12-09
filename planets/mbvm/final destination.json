@@ -63,7 +63,33 @@
 		"textureMap" : "planets/assets/mbvm/final_destination_colormap.png",	
 		"minHeight" : 1000,
 		"maxHeight" : 1185,
-		"resolution" : 768
+		"resolution" : 768,
+		"tileBlendMap": "planets/assets/mbvm/final_destination_blendmap.png",
+        "baseTile": {
+            "size": 4,
+			"textureTile": "planets/assets/tile/Terrain_TS_SandWhite_d.png",
+            "normalTile": "planets/assets/tile/Terrain_TS_SandWhite_n.png",
+            "normalStrength": 1
+        },
+        "redTile": {
+            "size": 4,
+            "textureTile": "planets/assets/tile/Terrain_TH_CraterRock_d.png",
+            "normalTile": "planets/assets/tile/Terrain_TH_CraterRock_n.png",
+            "normalStrength": 2
+        },
+		"blueTile": {
+            "size": 4,
+			"textureTile": "planets/assets/tile/Terrain_TH_Snow_d.png",
+            "normalTile": "planets/assets/tile/Terrain_TH_Snow_n.png",
+			"smoothnessTile": "planets/assets/tile/Terrain_TH_Snow_s.png",
+            "normalStrength": 1
+        },
+		"greenTile": {
+            "size": 4,
+			"textureTile": "planets/assets/tile/Terrain_TH_GrassV2_diffuse.png",
+            "normalTile": "planets/assets/tile/Terrain_TH_GrassDetailV1_normal.png",
+            "normalStrength": 1
+        }
 	},
 	"Props": {
 		"details": [
