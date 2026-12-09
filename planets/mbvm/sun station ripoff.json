@@ -19,7 +19,7 @@
 	{
         "semiMajorAxis" : 3000,
 		"inclination" : 46,
-		"primaryBody" : "Sol",
+		"primaryBody" : "Sublimination",
 		"isMoon" : false,
 		"longitudeOfAscendingNode" : 0,
 		"eccentricity" : 0,
