@@ -1,0 +1,73 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "Deposition",
+	"starSystem" : "mbvm.iltvotdsmbifp3_dotm",
+	"Base" :
+	{
+		"surfaceGravity" : 50,
+		"surfaceSize" : 1000,
+		"hasMapMarker" : true,
+		"gravityFallOff" : "inverseSquared"
+	},
+	"Orbit" :
+	{	
+		"primaryBody" : "Sublimination",
+		"semiMajorAxis" : 50000,
+		"argumentOfPeriapsis" : 89,
+		"inclination": 90,
+		"isTidallyLocked": true,
+		"showOrbitLine" : true,
+		"siderealPeriod" : 100,
+		"isStatic" : false
+	},
+	"Props": {
+		"details": [
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_DustTail",
+"position": {"x": 0, "y": 0, "z": 0},
+"rotation": {"x": 0, "y": 0, "z": -90},
+				"keepLoaded": true,
+				"stretch": { "x": 63.5, "y": 53.5, "z": 53.5}
+			},
+			{
+		"path": "Comet_Body/Sector_CO/Effects_CO/Effects_CO_TailMeshes/Effects_CO_GasTail",
+"position": {"x": 0, "y": 0, "z": 0},
+"rotation": {"x": 0, "y": 0, "z": -90},
+				"keepLoaded": true,
+				"stretch": { "x": 35, "y": 80, "z": 80}
+			}
+		]
+	},
+	"Star" :
+	{
+		"curve": [
+			{
+				"time": 1,
+				"value": 1
+			},
+			{
+				"time": 11,
+				"value": 0.8
+			}
+		],
+		"size" : 8000,
+		"lifespan": 12,
+		"supernovaSize" : 18000,
+		"solarLuminosity": 2,
+		"stellarDeathType" : "supernova",
+		"stellarRemnantType": "blackHole",
+		"starRampTexture": "planets/assets/big_star_ramp.png",
+		"tint": {
+			"r": 132,
+			"g": 184,
+			"b": 228,
+			"a": 255
+		},
+		"endTint": {
+			"r": 74,
+			"g": 89,
+			"b": 197,
+			"a": 255
+		}
+	}
+}
