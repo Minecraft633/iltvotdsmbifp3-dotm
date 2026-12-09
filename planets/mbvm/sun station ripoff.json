@@ -1,0 +1,42 @@
+{
+	"$schema": "https://raw.githubusercontent.com/Outer-Wilds-New-Horizons/new-horizons/main/NewHorizons/Schemas/body_schema.json",
+	"name" : "The Stranger Station",
+	"starSystem" : "mbvm.iltvotdsmbifp3_dotm",
+	"Base" :
+	{
+		"surfaceGravity" : 0,
+		"surfaceSize" : 0,
+		"showMinimap": false,
+		"hasAmbientLight" : true,
+		"soiOverride": 600
+	},
+	"MapMarker": {
+		"enabled": true,
+		"minDisplayDistanceOverride": 200,
+		"maxDisplayDistanceOverride": 1000
+	},
+	"Orbit" :
+	{
+        "semiMajorAxis" : 3000,
+		"inclination" : 46,
+		"primaryBody" : "Sol",
+		"isMoon" : false,
+		"longitudeOfAscendingNode" : 0,
+		"eccentricity" : 0,
+		"argumentOfPeriapsis": 15,
+		"trueAnomaly" : 358,
+		"isTidallyLocked": true
+	},
+	"Props": {
+		"details": [
+			{	
+				"assetBundle" : "planets/assets/mbvm/mbvm_asset_bundle",
+				"position": {"x": 0, "y": 0, "z": 0},
+                "path": "Assets/MBVMAssetBundle/StrangerStation.prefab",
+                "keepLoaded": true
+			}
+		]
+	}
+}
+
+
